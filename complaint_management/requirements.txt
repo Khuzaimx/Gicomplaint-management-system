@@ -1,0 +1,6 @@
+Django>=5.2
+django-allauth
+django-allauth[socialaccount]
+django-allauth-ui
+django-widget-tweaks
+slippers
